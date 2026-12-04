@@ -1,0 +1,15 @@
+# Vivado / build outputs
+build/
+*.bit
+*.dcp
+*.runs/
+*.gen/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.jou
+*.log
+.Xil/
+__pycache__/
+*.pyc
