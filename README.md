@@ -108,7 +108,6 @@ rtl/rom/    config shadow, Identify and log images (.mem)
 sim/        six self-checking testbenches
 constrs/    M.2 edge pin constraints
 tools/      IP build, elaboration, bitstream, simulation runner
-docs/       design notes, verification checklist, config-space notes
 ```
 
 ## Limitations
@@ -125,8 +124,8 @@ docs/       design notes, verification checklist, config-space notes
   your Vivado version; an untimed domain that reports "met" is worse than a
   failure.
 - **Config space:** the 7-series hard IP fixes the standard capability
-  offsets and link capability. See `docs/config_space_strategy.md` for the
-  deltas.
+  offsets and link capability. Those deltas are a board limit, not something
+  the endpoint hides.
 
 ## Reference identity
 
